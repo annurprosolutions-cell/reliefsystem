@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akses Bahan Pembelian - Ts. Ruzbihan Bakhtiar</title>
+    <!-- Tailwind CSS untuk styling pantas dan cantik -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .btn-hover {
+            transition: all 0.3s ease;
+        }
+        .btn-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-slate-100 min-h-screen flex items-center justify-center p-4">
+
+    <!-- Kad Utama -->
+    <div class="bg-white max-w-md w-full rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+        
+        <!-- Header -->
+        <div class="bg-blue-900 p-8 text-center relative overflow-hidden">
+            <!-- Hiasan latar belakang (Circles) -->
+            <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+                <div class="absolute -top-10 -right-10 w-32 h-32 bg-white rounded-full"></div>
+                <div class="absolute top-10 -left-10 w-20 h-20 bg-white rounded-full"></div>
+            </div>
+            
+            <div class="relative z-10">
+                <div class="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+                    🎉
+                </div>
+                <h1 class="text-white text-2xl font-bold mb-2">Terima Kasih!</h1>
+                <p class="text-blue-100 text-sm">Pembelian anda telah disahkan.</p>
+            </div>
+        </div>
+
+        <!-- Konten Butang -->
+        <div class="p-8 space-y-8">
+            
+            <!-- Bahagian 1: Telegram -->
+            <div class="text-center">
+                <h2 class="text-gray-800 font-semibold mb-3 flex items-center justify-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                    Join Group Support
+                </h2>
+                <p class="text-gray-500 text-sm mb-4">Sila masuk ke group Telegram rasmi untuk info terkini.</p>
+                
+                <a href="https://t.me/+DJFwcgFUtTMyOWI1" target="_blank" class="btn-hover flex items-center justify-center gap-3 w-full bg-[#0088cc] hover:bg-[#0077b5] text-white font-bold py-4 px-6 rounded-xl group">
+                    <!-- Ikon Telegram SVG -->
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 11.944 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                    </svg>
+                    MASUK GROUP TELEGRAM
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+
+            <div class="relative">
+                <div class="absolute inset-0 flex items-center">
+                    <div class="w-full border-t border-gray-200"></div>
+                </div>
+                <div class="relative flex justify-center text-sm">
+                    <span class="px-2 bg-white text-gray-400">Dan</span>
+                </div>
+            </div>
+
+            <!-- Bahagian 2: Google Drive -->
+            <div class="text-center">
+                <h2 class="text-gray-800 font-semibold mb-3 flex items-center justify-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 19a2 2 0 01-2-2V7a2 2 0 012-2h4l2 2h4a2 2 0 012 2v1M5 19h14a2 2 0 002-2v-5a2 2 0 00-2-2H9a2 2 0 00-2 2v5a2 2 0 01-2 2z" />
+                    </svg>
+                    Download Bahan Lengkap
+                </h2>
+                <p class="text-gray-500 text-sm mb-4">Akses video guide, template, dan bahan rujukan.</p>
+
+                <a href="https://drive.google.com/drive/folders/1OxwuzpDrRDpHHJtzowhanG4DAwyWz03O?usp=drive_link" target="_blank" class="btn-hover flex items-center justify-center gap-3 w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-4 px-6 rounded-xl group">
+                    <!-- Ikon Drive SVG -->
+                    <svg class="w-6 h-6" viewBox="0 0 87.3 78" xmlns="http://www.w3.org/2000/svg">
+                        <path d="m6.6 66.85 3.85 6.65c.8 1.4 1.9 2.5 3.2 3.3l12.3-21.3-8.7-15-10.65 18.35c-.95 1.65-1.45 3.55-1.45 5.5s.5 3.85 1.45 5.5z" fill="#0066da"/>
+                        <path d="m43.65 25-12.3-21.35c-1.3.8-2.4 1.9-3.2 3.3l-10.65 18.35 15 26h21.1z" fill="#00ac47"/>
+                        <path d="m73.55 66.85c.95-1.65 1.45-3.55 1.45-5.5s-.5-3.85-1.45-5.5l-10.65-18.35-12.7 22-12.3 21.3h25.1c1.9 0 3.8-.5 5.5-1.45s3.15-2.35 4-4z" fill="#ea4335"/>
+                        <path d="m43.65 25 12.3-21.35c-.8-1.4-1.9-2.5-3.2-3.3l-24.35 42.15 12.7 22 15-26z" fill="#00832d"/>
+                        <path d="m59.65 52.5-12.7-22-15-26-3.85 6.65c-.8 1.4-1.9 2.5-3.2 3.3l12.3 21.3z" fill="#2684fc"/>
+                        <path d="m73.4 52.5-12.7-22h-30l-12.3 21.3h30c1.9 0 3.8.5 5.5 1.45s3.15 2.35 4 4z" fill="#ffba00"/>
+                    </svg>
+                    AKSES BAHAN & VIDEO
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                    </svg>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="bg-gray-50 border-t border-gray-100 p-6 text-center">
+            <p class="text-gray-500 text-sm mb-1">Terima kasih kerana membeli</p>
+            <p class="text-gray-900 font-bold text-lg">Ts. Ruzbihan Bakhtiar</p>
+            
+            <div class="mt-4 flex justify-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-blue-500 opacity-50"></span>
+                <span class="w-2 h-2 rounded-full bg-blue-500 opacity-50"></span>
+                <span class="w-2 h-2 rounded-full bg-blue-500 opacity-50"></span>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
